@@ -1,0 +1,127 @@
+﻿Γû▓ Next.js 16.2.2 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+node.exe : Error: Cannot apply 
+unknown utility class 
+`border-gray-200`. Are you 
+using CSS modules or similar 
+and missing `@reference`? https
+://tailwindcss.com/docs/functio
+ns-and-directives#reference-dir
+ective
+At line:1 char:1
++ & "D:\Perry\App_Feature\Node/
+node.exe" 
+"D:\Perry\App_Feature\Node/nod 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~
+    + CategoryInfo          :  
+   NotSpecified: (Error: Cann  
+  ot a...rence-directive:Str   
+ ing) [], RemoteException
+    + FullyQualifiedErrorId :  
+   NativeCommandError
+ 
+    [2m[at onInvalidCandidate 
+(D:\WEBKHACH\node_modules\tailw
+indcss\dist\lib.js:21:1314)][0
+m
+    [2m[at Ee (D:\WEBKHACH\nod
+e_modules\tailwindcss\dist\lib.
+js:16:37066)][0m
+    [2m[at D:\WEBKHACH\node_mo
+dules\tailwindcss\dist\lib.js:2
+1:355][0m
+    [2m[at _r (D:\WEBKHACH\nod
+e_modules\tailwindcss\dist\lib.
+js:3:1733)][0m
+    [2m[at I (D:\WEBKHACH\node
+_modules\tailwindcss\dist\lib.j
+s:3:1377)][0m
+    [2m[at Te (D:\WEBKHACH\nod
+e_modules\tailwindcss\dist\lib.
+js:21:172)][0m
+    [2m[at mn (D:\WEBKHACH\nod
+e_modules\tailwindcss\dist\lib.
+js:38:294)][0m
+    [2m[at process.processTick
+sAndRejections (node:internal/p
+rocess/task_queues:105:5)][0m
+    [2m[at async gn (D:\WEBKHA
+CH\node_modules\tailwindcss\dis
+t\lib.js:38:631)][0m
+    [2m[at async Xr (D:\WEBKHA
+CH\node_modules\@tailwindcss\no
+de\dist\index.js:10:3416)][0m
+
+> Build error occurred
+Error: Turbopack build failed 
+with 1 errors:
+./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: D:
+\WEBKHACH\src\app\globals.css:1
+:1: Cannot apply unknown 
+utility class 
+`border-gray-200`. Are you 
+using CSS modules or similar 
+and missing `@reference`? https
+://tailwindcss.com/docs/functio
+ns-and-directives#reference-dir
+ective
+    at Input.error (node_module
+s/postcss/lib/input.js:135:16) 
+[D:\WEBKHACH\.next\build\chunks
+\node_modules_13sb.px._.js:4651
+:22]
+    at error (node_modules/post
+css/lib/node.js:146:32) [D:\WEB
+KHACH\.next\build\chunks\node_m
+odules_13sb.px._.js:928:38]
+    [at Object.Once (D:\WEBKHAC
+H\node_modules\@tailwindcss\pos
+tcss\dist\index.js:10:6913)]
+    [at process.processTicksAnd
+Rejections (node:internal/proce
+ss/task_queues:105:5)]
+    at async 
+LazyResult.runAsync (node_modul
+es/postcss/lib/lazy-result.js:2
+93:11) [D:\WEBKHACH\.next\build
+\chunks\node_modules_13sb.px._.
+js:6214:21]
+    at async transform (turbopa
+ck:///[turbopack-node]/transfor
+ms/postcss.ts:70:34) [D:\WEBKHA
+CH\.next\build\chunks\[root-of-
+the-server]__0d-m0h0._.js:146:3
+6]
+    at async run (turbopack:///
+[turbopack-node]/child_process/
+evaluate.ts:89:23) [D:\WEBKHACH
+\.next\build\chunks\[root-of-th
+e-server]__0ubbtyl._.js:443:31]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css 
+[Client Component Browser]
+    ./src/app/layout.tsx 
+[Server Component]
+
+
+    at async transform (turbopa
+ck:///[turbopack-node]/transfor
+ms/postcss.ts:70:34) [D:\WEBKHA
+CH\.next\build\chunks\[root-of-
+the-server]__0d-m0h0._.js:146:3
+6])
+    at async run (turbopack:///
+[turbopack-node]/child_process/
+evaluate.ts:89:23) [D:\WEBKHACH
+\.next\build\chunks\[root-of-th
+e-server]__0ubbtyl._.js:443:31]
+)
